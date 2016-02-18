@@ -1,0 +1,5 @@
+- Git clone the project
+- Run bower install
+- Run npm install
+- If needed install in some way grunt :( (may be this ?? npm install -g grunt-cli; npm install grunt or bower install grunt)
+- Run grunt serve
