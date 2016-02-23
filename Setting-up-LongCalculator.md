@@ -1,4 +1,5 @@
 - Git clone the project
+- If you don't have installed node.js, you should install it
 - Run bower install
 - If it is necessary to pick an Angular or another dependency version pick the latest one
 - Run npm install
